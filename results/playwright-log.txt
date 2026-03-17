@@ -1,0 +1,353 @@
+{"level":30,"time":"2026-03-17T12:51:26.643Z","pid":10913,"hostname":"(none)","msg":"Listening on 127.0.0.1:37949"}
+{"level":30,"time":"2026-03-17T12:51:26.709Z","pid":10913,"hostname":"(none)","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-17T12:51:26.767Z","pid":10913,"hostname":"(none)","msg":"Adding browser to stack: chromium, version: 141.0.7390.37"}
+{"level":30,"time":"2026-03-17T12:51:26.767Z","pid":10913,"hostname":"(none)","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-17T12:51:26.767Z","pid":10913,"hostname":"(none)","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-17T12:51:26.770Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:26.770Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:26.773Z","pid":10913,"hostname":"(none)","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-17T12:51:26.773Z","pid":10913,"hostname":"(none)","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@45b8d2d5913fc88c695f5314ea078024\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=286a3c37-b1dc-424f-94ff-dee7f22a950a\"}"}
+{"level":30,"time":"2026-03-17T12:51:26.779Z","pid":10913,"hostname":"(none)","msg":"Setting default timeout for context context=f6a3df37-e96d-4ca3-9389-90caa213ce67 to 10000"}
+{"level":30,"time":"2026-03-17T12:51:26.779Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=f6a3df37-e96d-4ca3-9389-90caa213ce67"}
+{"level":30,"time":"2026-03-17T12:51:26.804Z","pid":10913,"hostname":"(none)","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-17T12:51:26.804Z","pid":10913,"hostname":"(none)","msg":"Changed active page"}
+{"level":30,"time":"2026-03-17T12:51:36.807Z","pid":10913,"hostname":"(none)","msg":"Error of node method  newPage"}
+================= Original suppressed error =================
+page.goto: Timeout 10000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.saucedemo.com/", waiting until "load"[22m
+
+    at newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13017:18)
+    at async PlaywrightServer.newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-17T12:51:36.811Z","pid":10913,"hostname":"(none)","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11096:11)
+    at takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:34)
+    at Object.onReceiveHalfClose (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-17T12:51:36.812Z","pid":10913,"hostname":"(none)","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-03-17T12:51:36.818Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.819Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.823Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.823Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.825Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.825Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.827Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.827Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.829Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.829Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.831Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=f6a3df37-e96d-4ca3-9389-90caa213ce67"}
+{"level":30,"time":"2026-03-17T12:51:36.832Z","pid":10913,"hostname":"(none)","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:51:36.837Z","pid":10913,"hostname":"(none)","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:51:36.839Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.839Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:36.841Z","pid":10913,"hostname":"(none)","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-17T12:51:36.842Z","pid":10913,"hostname":"(none)","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@45b8d2d5913fc88c695f5314ea078024\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=286a3c37-b1dc-424f-94ff-dee7f22a950a\"}"}
+{"level":30,"time":"2026-03-17T12:51:36.845Z","pid":10913,"hostname":"(none)","msg":"Setting default timeout for context context=ba73d5d7-df87-43e6-8280-180d07400fd5 to 10000"}
+{"level":30,"time":"2026-03-17T12:51:36.845Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=ba73d5d7-df87-43e6-8280-180d07400fd5"}
+{"level":30,"time":"2026-03-17T12:51:36.868Z","pid":10913,"hostname":"(none)","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-17T12:51:36.868Z","pid":10913,"hostname":"(none)","msg":"Changed active page"}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-17T12:51:46.869Z","pid":10913,"hostname":"(none)","msg":"Error of node method  newPage"}
+page.goto: Timeout 10000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.saucedemo.com/", waiting until "load"[22m
+
+    at newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13017:18)
+    at async PlaywrightServer.newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-17T12:51:46.872Z","pid":10913,"hostname":"(none)","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11096:11)
+    at takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:34)
+    at Object.onReceiveHalfClose (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-17T12:51:46.873Z","pid":10913,"hostname":"(none)","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-03-17T12:51:46.878Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.878Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.881Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.881Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.882Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.883Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.885Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.885Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.887Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.887Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.888Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=ba73d5d7-df87-43e6-8280-180d07400fd5"}
+{"level":30,"time":"2026-03-17T12:51:46.889Z","pid":10913,"hostname":"(none)","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:51:46.891Z","pid":10913,"hostname":"(none)","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:51:46.893Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.893Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:46.896Z","pid":10913,"hostname":"(none)","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-17T12:51:46.896Z","pid":10913,"hostname":"(none)","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@45b8d2d5913fc88c695f5314ea078024\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=286a3c37-b1dc-424f-94ff-dee7f22a950a\"}"}
+{"level":30,"time":"2026-03-17T12:51:46.898Z","pid":10913,"hostname":"(none)","msg":"Setting default timeout for context context=638a23d5-1836-4b76-b30c-87347ce21770 to 10000"}
+{"level":30,"time":"2026-03-17T12:51:46.898Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=638a23d5-1836-4b76-b30c-87347ce21770"}
+{"level":30,"time":"2026-03-17T12:51:46.919Z","pid":10913,"hostname":"(none)","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-17T12:51:46.919Z","pid":10913,"hostname":"(none)","msg":"Changed active page"}
+{"level":30,"time":"2026-03-17T12:51:56.919Z","pid":10913,"hostname":"(none)","msg":"Error of node method  newPage"}
+================= Original suppressed error =================
+page.goto: Timeout 10000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.saucedemo.com/", waiting until "load"[22m
+
+    at newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13017:18)
+    at async PlaywrightServer.newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11096:11)
+    at takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:34)
+    at Object.onReceiveHalfClose (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-17T12:51:56.923Z","pid":10913,"hostname":"(none)","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-17T12:51:56.923Z","pid":10913,"hostname":"(none)","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-03-17T12:51:56.928Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.928Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.931Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.931Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.932Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.932Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.934Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.934Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.936Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.936Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.937Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=638a23d5-1836-4b76-b30c-87347ce21770"}
+{"level":30,"time":"2026-03-17T12:51:56.938Z","pid":10913,"hostname":"(none)","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:51:56.940Z","pid":10913,"hostname":"(none)","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:51:56.942Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.942Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:51:56.944Z","pid":10913,"hostname":"(none)","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-17T12:51:56.944Z","pid":10913,"hostname":"(none)","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@45b8d2d5913fc88c695f5314ea078024\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=286a3c37-b1dc-424f-94ff-dee7f22a950a\"}"}
+{"level":30,"time":"2026-03-17T12:51:56.948Z","pid":10913,"hostname":"(none)","msg":"Setting default timeout for context context=3f815965-d68b-4c73-8101-435a9ce31b2c to 10000"}
+{"level":30,"time":"2026-03-17T12:51:56.948Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=3f815965-d68b-4c73-8101-435a9ce31b2c"}
+{"level":30,"time":"2026-03-17T12:51:56.971Z","pid":10913,"hostname":"(none)","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-17T12:51:56.971Z","pid":10913,"hostname":"(none)","msg":"Changed active page"}
+{"level":30,"time":"2026-03-17T12:52:06.972Z","pid":10913,"hostname":"(none)","msg":"Error of node method  newPage"}
+================= Original suppressed error =================
+page.goto: Timeout 10000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.saucedemo.com/", waiting until "load"[22m
+
+    at newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13017:18)
+    at async PlaywrightServer.newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-17T12:52:06.977Z","pid":10913,"hostname":"(none)","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11096:11)
+    at takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:34)
+    at Object.onReceiveHalfClose (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-17T12:52:06.977Z","pid":10913,"hostname":"(none)","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-03-17T12:52:06.981Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.981Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.984Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.984Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.986Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.986Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.987Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.987Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.990Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.990Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.991Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=3f815965-d68b-4c73-8101-435a9ce31b2c"}
+{"level":30,"time":"2026-03-17T12:52:06.992Z","pid":10913,"hostname":"(none)","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:52:06.994Z","pid":10913,"hostname":"(none)","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:52:06.997Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.997Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:06.999Z","pid":10913,"hostname":"(none)","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-17T12:52:06.999Z","pid":10913,"hostname":"(none)","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@45b8d2d5913fc88c695f5314ea078024\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=286a3c37-b1dc-424f-94ff-dee7f22a950a\"}"}
+{"level":30,"time":"2026-03-17T12:52:07.002Z","pid":10913,"hostname":"(none)","msg":"Setting default timeout for context context=9902c628-7bc4-42c8-8c15-5d4b666e2218 to 10000"}
+{"level":30,"time":"2026-03-17T12:52:07.002Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=9902c628-7bc4-42c8-8c15-5d4b666e2218"}
+{"level":30,"time":"2026-03-17T12:52:07.026Z","pid":10913,"hostname":"(none)","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-17T12:52:07.026Z","pid":10913,"hostname":"(none)","msg":"Changed active page"}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-17T12:52:17.026Z","pid":10913,"hostname":"(none)","msg":"Error of node method  newPage"}
+page.goto: Timeout 10000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.saucedemo.com/", waiting until "load"[22m
+
+    at newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13017:18)
+    at async PlaywrightServer.newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-17T12:52:17.030Z","pid":10913,"hostname":"(none)","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11096:11)
+    at takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:34)
+    at Object.onReceiveHalfClose (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-17T12:52:17.031Z","pid":10913,"hostname":"(none)","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-03-17T12:52:17.035Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.036Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.039Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.039Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.040Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.040Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.041Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.041Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.043Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.043Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.044Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=9902c628-7bc4-42c8-8c15-5d4b666e2218"}
+{"level":30,"time":"2026-03-17T12:52:17.045Z","pid":10913,"hostname":"(none)","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:52:17.047Z","pid":10913,"hostname":"(none)","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:52:17.049Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.049Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:17.052Z","pid":10913,"hostname":"(none)","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-17T12:52:17.052Z","pid":10913,"hostname":"(none)","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@45b8d2d5913fc88c695f5314ea078024\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=286a3c37-b1dc-424f-94ff-dee7f22a950a\"}"}
+{"level":30,"time":"2026-03-17T12:52:17.054Z","pid":10913,"hostname":"(none)","msg":"Setting default timeout for context context=acc6b13e-d205-4438-a289-35f84759d102 to 10000"}
+{"level":30,"time":"2026-03-17T12:52:17.054Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=acc6b13e-d205-4438-a289-35f84759d102"}
+{"level":30,"time":"2026-03-17T12:52:17.079Z","pid":10913,"hostname":"(none)","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-17T12:52:17.079Z","pid":10913,"hostname":"(none)","msg":"Changed active page"}
+{"level":30,"time":"2026-03-17T12:52:27.079Z","pid":10913,"hostname":"(none)","msg":"Error of node method  newPage"}
+================= Original suppressed error =================
+page.goto: Timeout 10000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.saucedemo.com/", waiting until "load"[22m
+
+    at newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13017:18)
+    at async PlaywrightServer.newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-17T12:52:27.083Z","pid":10913,"hostname":"(none)","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11096:11)
+    at takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:34)
+    at Object.onReceiveHalfClose (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-17T12:52:27.083Z","pid":10913,"hostname":"(none)","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-03-17T12:52:27.090Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.090Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.093Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.093Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.095Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.095Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.096Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.096Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.098Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.098Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.099Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=acc6b13e-d205-4438-a289-35f84759d102"}
+{"level":30,"time":"2026-03-17T12:52:27.100Z","pid":10913,"hostname":"(none)","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:52:27.102Z","pid":10913,"hostname":"(none)","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:52:27.104Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.104Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:27.106Z","pid":10913,"hostname":"(none)","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-17T12:52:27.106Z","pid":10913,"hostname":"(none)","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@45b8d2d5913fc88c695f5314ea078024\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=286a3c37-b1dc-424f-94ff-dee7f22a950a\"}"}
+{"level":30,"time":"2026-03-17T12:52:27.108Z","pid":10913,"hostname":"(none)","msg":"Setting default timeout for context context=5585dc60-750d-4220-a4ea-f18f29ad93d1 to 10000"}
+{"level":30,"time":"2026-03-17T12:52:27.109Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=5585dc60-750d-4220-a4ea-f18f29ad93d1"}
+{"level":30,"time":"2026-03-17T12:52:27.131Z","pid":10913,"hostname":"(none)","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-17T12:52:27.131Z","pid":10913,"hostname":"(none)","msg":"Changed active page"}
+{"level":30,"time":"2026-03-17T12:52:37.131Z","pid":10913,"hostname":"(none)","msg":"Error of node method  newPage"}
+================= Original suppressed error =================
+page.goto: Timeout 10000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.saucedemo.com/", waiting until "load"[22m
+
+    at newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13017:18)
+    at async PlaywrightServer.newPage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-17T12:52:37.134Z","pid":10913,"hostname":"(none)","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11096:11)
+    at takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13635:34)
+    at Object.onReceiveHalfClose (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-17T12:52:37.135Z","pid":10913,"hostname":"(none)","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-03-17T12:52:37.139Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.140Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.143Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.143Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.144Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.144Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.146Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.146Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.148Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.148Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.150Z","pid":10913,"hostname":"(none)","msg":"Changed active context: context=5585dc60-750d-4220-a4ea-f18f29ad93d1"}
+{"level":30,"time":"2026-03-17T12:52:37.151Z","pid":10913,"hostname":"(none)","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:52:37.153Z","pid":10913,"hostname":"(none)","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-17T12:52:37.155Z","pid":10913,"hostname":"(none)","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2026-03-17T12:52:37.198Z","pid":10913,"hostname":"(none)","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:12672:15)
+    at PlaywrightServer.getActiveBrowser (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13622:59)
+    at PlaywrightServer.setTimeout (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js:13873:57)
+    at Object.onReceiveHalfClose (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/usr/local/lib/python3.11/dist-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-17T12:52:37.201Z","pid":10913,"hostname":"(none)","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.201Z","pid":10913,"hostname":"(none)","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-17T12:52:37.220Z","pid":10913,"hostname":"(none)","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-17T12:52:37.221Z","pid":10913,"hostname":"(none)","msg":"End of node method closeAllBrowsers"}

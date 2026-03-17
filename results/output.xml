@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.14 on linux)" generated="2026-03-17T12:51:26.044085" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Tests" source="/home/user/Claude/tests/login_tests.robot">
+<kw name="New Browser" owner="Browser" type="SETUP">
+<msg time="2026-03-17T12:51:26.176889" level="INFO">{"browser": "chromium", "headless": true, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/home/user/Claude/results/browser/traces/temp/def11575-f083-4bae-aa8c-07e9a5b7bb3c"}</msg>
+<msg time="2026-03-17T12:51:26.181819" level="INFO">Starting Browser process /usr/local/lib/python3.11/dist-packages/Browser/wrapper/index.js using at 127.0.0.1:37949</msg>
+<msg time="2026-03-17T12:51:26.768214" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":true,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/home/user/Claude/results/browser/traces/temp/def11575-f083-4bae-aa8c-07e9a5b7bb3c"}</msg>
+<arg>chromium</arg>
+<arg>headless=True</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-17T12:51:26.176319" elapsed="0.592040"/>
+</kw>
+<test id="s1-t1" name="TC01 - Connexion réussie avec utilisateur standard" line="34">
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-17T12:51:36.812954" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-03-17T12:51:36.813122" level="INFO">See also file:///home/user/Claude/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-17T12:51:36.813574" level="FAIL">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="FAIL" start="2026-03-17T12:51:26.771663" elapsed="10.043964">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_USERNAME}</arg>
+<arg>${VALID_USER}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:36.815923" elapsed="0.000099"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_PASSWORD}</arg>
+<arg>${VALID_PASS}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:36.816135" elapsed="0.000059"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>${BTN_LOGIN}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:36.816293" elapsed="0.000044"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>css=.inventory_list</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:36.816431" elapsed="0.000040"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>==</arg>
+<arg>${INVENTORY_URL}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:36.816587" elapsed="0.000044"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<arg>filename=TC01_login_success.png</arg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:36.816750" elapsed="0.000057"/>
+</kw>
+<kw name="Close Page" owner="Browser" type="TEARDOWN">
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the ``page`` in ``context`` in ``browser``.</doc>
+<status status="PASS" start="2026-03-17T12:51:36.817063" elapsed="0.002922"/>
+</kw>
+<msg time="2026-03-17T12:51:36.828364" level="INFO">Switching context to context=f6a3df37-e96d-4ca3-9389-90caa213ce67 in CURRENT</msg>
+<msg time="2026-03-17T12:51:36.832032" level="INFO">Successfully changed active context: context=f6a3df37-e96d-4ca3-9389-90caa213ce67</msg>
+<msg time="2026-03-17T12:51:36.838096" level="INFO">Successfully closed Context</msg>
+<doc>Vérifie qu'un utilisateur valide peut se connecter</doc>
+<tag>login</tag>
+<tag>positive</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-03-17T12:51:26.768579" elapsed="10.051501">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</test>
+<test id="s1-t2" name="TC02 - Échec connexion - mot de passe incorrect" line="46">
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-17T12:51:46.873800" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-03-17T12:51:46.873964" level="INFO">See also file:///home/user/Claude/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-17T12:51:46.874112" level="FAIL">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="FAIL" start="2026-03-17T12:51:36.840459" elapsed="10.034275">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_USERNAME}</arg>
+<arg>${VALID_USER}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:46.875028" elapsed="0.000086"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_PASSWORD}</arg>
+<arg>wrong_password</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:46.875208" elapsed="0.000042"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>${BTN_LOGIN}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:46.875332" elapsed="0.000039"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>${ERROR_MSG}</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:46.875446" elapsed="0.000035"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<var>${error_text}</var>
+<arg>${ERROR_MSG}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:46.875592" elapsed="0.000038"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${error_text}</arg>
+<arg>Username and password do not match</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:46.875728" elapsed="0.000036"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<arg>filename=TC02_wrong_password.png</arg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:46.875843" elapsed="0.000032"/>
+</kw>
+<kw name="Close Page" owner="Browser" type="TEARDOWN">
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the ``page`` in ``context`` in ``browser``.</doc>
+<status status="PASS" start="2026-03-17T12:51:46.876116" elapsed="0.002955"/>
+</kw>
+<msg time="2026-03-17T12:51:46.886160" level="INFO">Switching context to context=ba73d5d7-df87-43e6-8280-180d07400fd5 in CURRENT</msg>
+<msg time="2026-03-17T12:51:46.888878" level="INFO">Successfully changed active context: context=ba73d5d7-df87-43e6-8280-180d07400fd5</msg>
+<msg time="2026-03-17T12:51:46.892254" level="INFO">Successfully closed Context</msg>
+<doc>Vérifie qu'un mauvais mot de passe affiche une erreur</doc>
+<tag>login</tag>
+<tag>negative</tag>
+<tag>security</tag>
+<status status="FAIL" start="2026-03-17T12:51:36.838485" elapsed="10.040744">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</test>
+<test id="s1-t3" name="TC03 - Échec connexion - utilisateur bloqué" line="59">
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-17T12:51:56.924585" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-03-17T12:51:56.924735" level="INFO">See also file:///home/user/Claude/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-17T12:51:56.924890" level="FAIL">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="FAIL" start="2026-03-17T12:51:46.894512" elapsed="10.030974">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_USERNAME}</arg>
+<arg>${LOCKED_USER}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:56.925740" elapsed="0.000078"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_PASSWORD}</arg>
+<arg>${VALID_PASS}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:56.925913" elapsed="0.000040"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>${BTN_LOGIN}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:56.926035" elapsed="0.000037"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>${ERROR_MSG}</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:56.926158" elapsed="0.000036"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<var>${error_text}</var>
+<arg>${ERROR_MSG}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:56.926278" elapsed="0.000052"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${error_text}</arg>
+<arg>Sorry, this user has been locked out</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:56.926418" elapsed="0.000036"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<arg>filename=TC03_locked_user.png</arg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="NOT RUN" start="2026-03-17T12:51:56.926531" elapsed="0.000061"/>
+</kw>
+<kw name="Close Page" owner="Browser" type="TEARDOWN">
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the ``page`` in ``context`` in ``browser``.</doc>
+<status status="PASS" start="2026-03-17T12:51:56.926807" elapsed="0.002275"/>
+</kw>
+<msg time="2026-03-17T12:51:56.935065" level="INFO">Switching context to context=638a23d5-1836-4b76-b30c-87347ce21770 in CURRENT</msg>
+<msg time="2026-03-17T12:51:56.937691" level="INFO">Successfully changed active context: context=638a23d5-1836-4b76-b30c-87347ce21770</msg>
+<msg time="2026-03-17T12:51:56.940886" level="INFO">Successfully closed Context</msg>
+<doc>Vérifie qu'un utilisateur bloqué ne peut pas se connecter</doc>
+<tag>login</tag>
+<tag>negative</tag>
+<tag>security</tag>
+<status status="FAIL" start="2026-03-17T12:51:46.892662" elapsed="10.036521">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</test>
+<test id="s1-t4" name="TC04 - Échec connexion - champs vides" line="72">
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-17T12:52:06.977938" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-03-17T12:52:06.978098" level="INFO">See also file:///home/user/Claude/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-17T12:52:06.978243" level="FAIL">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="FAIL" start="2026-03-17T12:51:56.943358" elapsed="10.035542">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>${BTN_LOGIN}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:06.979201" elapsed="0.000078"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>${ERROR_MSG}</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:06.979368" elapsed="0.000037"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<var>${error_text}</var>
+<arg>${ERROR_MSG}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:06.979506" elapsed="0.000059"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${error_text}</arg>
+<arg>Username is required</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:06.979686" elapsed="0.000042"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<arg>filename=TC04_empty_fields.png</arg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:06.979813" elapsed="0.000037"/>
+</kw>
+<kw name="Close Page" owner="Browser" type="TEARDOWN">
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the ``page`` in ``context`` in ``browser``.</doc>
+<status status="PASS" start="2026-03-17T12:52:06.980097" elapsed="0.002290"/>
+</kw>
+<msg time="2026-03-17T12:52:06.988588" level="INFO">Switching context to context=3f815965-d68b-4c73-8101-435a9ce31b2c in CURRENT</msg>
+<msg time="2026-03-17T12:52:06.992244" level="INFO">Successfully changed active context: context=3f815965-d68b-4c73-8101-435a9ce31b2c</msg>
+<msg time="2026-03-17T12:52:06.995407" level="INFO">Successfully closed Context</msg>
+<doc>Vérifie qu'un formulaire vide affiche une erreur</doc>
+<tag>login</tag>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" start="2026-03-17T12:51:56.941260" elapsed="10.041238">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</test>
+<test id="s1-t5" name="TC05 - Échec connexion - mot de passe vide" line="83">
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-17T12:52:17.032140" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-03-17T12:52:17.032314" level="INFO">See also file:///home/user/Claude/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-17T12:52:17.032447" level="FAIL">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="FAIL" start="2026-03-17T12:52:06.997976" elapsed="10.035073">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_USERNAME}</arg>
+<arg>${VALID_USER}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:17.033295" elapsed="0.000076"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>${BTN_LOGIN}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:17.033464" elapsed="0.000039"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>${ERROR_MSG}</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:17.033609" elapsed="0.000040"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<var>${error_text}</var>
+<arg>${ERROR_MSG}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:17.033738" elapsed="0.000035"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${error_text}</arg>
+<arg>Password is required</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:17.033855" elapsed="0.000042"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<arg>filename=TC05_empty_password.png</arg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:17.033975" elapsed="0.000033"/>
+</kw>
+<kw name="Close Page" owner="Browser" type="TEARDOWN">
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the ``page`` in ``context`` in ``browser``.</doc>
+<status status="PASS" start="2026-03-17T12:52:17.034219" elapsed="0.002458"/>
+</kw>
+<msg time="2026-03-17T12:52:17.042519" level="INFO">Switching context to context=9902c628-7bc4-42c8-8c15-5d4b666e2218 in CURRENT</msg>
+<msg time="2026-03-17T12:52:17.045229" level="INFO">Successfully changed active context: context=9902c628-7bc4-42c8-8c15-5d4b666e2218</msg>
+<msg time="2026-03-17T12:52:17.048433" level="INFO">Successfully closed Context</msg>
+<doc>Vérifie qu'un mot de passe manquant affiche une erreur</doc>
+<tag>login</tag>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" start="2026-03-17T12:52:06.995972" elapsed="10.040804">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</test>
+<test id="s1-t6" name="TC06 - Connexion utilisateur performance_glitch" line="95">
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-17T12:52:27.086785" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-03-17T12:52:27.086983" level="INFO">See also file:///home/user/Claude/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-17T12:52:27.087120" level="FAIL">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="FAIL" start="2026-03-17T12:52:17.050647" elapsed="10.037057">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_USERNAME}</arg>
+<arg>${PERF_USER}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:27.087932" elapsed="0.000078"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_PASSWORD}</arg>
+<arg>${VALID_PASS}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:27.088094" elapsed="0.000035"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>${BTN_LOGIN}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:27.088203" elapsed="0.000033"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>css=.inventory_list</arg>
+<arg>visible</arg>
+<arg>timeout=30s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:27.088306" elapsed="0.000034"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>==</arg>
+<arg>${INVENTORY_URL}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:27.088412" elapsed="0.000033"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<arg>filename=TC06_perf_user_login.png</arg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:27.088520" elapsed="0.000060"/>
+</kw>
+<kw name="Close Page" owner="Browser" type="TEARDOWN">
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the ``page`` in ``context`` in ``browser``.</doc>
+<status status="PASS" start="2026-03-17T12:52:27.088786" elapsed="0.002114"/>
+</kw>
+<msg time="2026-03-17T12:52:27.097594" level="INFO">Switching context to context=acc6b13e-d205-4438-a289-35f84759d102 in CURRENT</msg>
+<msg time="2026-03-17T12:52:27.100314" level="INFO">Successfully changed active context: context=acc6b13e-d205-4438-a289-35f84759d102</msg>
+<msg time="2026-03-17T12:52:27.102892" level="INFO">Successfully closed Context</msg>
+<doc>Vérifie que l'utilisateur avec délai peut se connecter (timeout étendu)</doc>
+<tag>login</tag>
+<tag>performance</tag>
+<tag>positive</tag>
+<status status="FAIL" start="2026-03-17T12:52:17.048829" elapsed="10.042205">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</test>
+<test id="s1-t7" name="TC07 - Déconnexion après connexion réussie" line="107">
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-17T12:52:37.135677" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-03-17T12:52:37.135897" level="INFO">See also file:///home/user/Claude/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-17T12:52:37.136066" level="FAIL">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="FAIL" start="2026-03-17T12:52:27.105186" elapsed="10.031496">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_USERNAME}</arg>
+<arg>${VALID_USER}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.136969" elapsed="0.000101"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${INPUT_PASSWORD}</arg>
+<arg>${VALID_PASS}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.137164" elapsed="0.000041"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>${BTN_LOGIN}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.137279" elapsed="0.000035"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>css=.inventory_list</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.137391" elapsed="0.000036"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>id=react-burger-menu-btn</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.137714" elapsed="0.000047"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>id=logout_sidebar_link</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.137836" elapsed="0.000043"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>id=logout_sidebar_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.138007" elapsed="0.000041"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>${BTN_LOGIN}</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.138124" elapsed="0.000035"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>==</arg>
+<arg>${URL}/</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.138232" elapsed="0.000035"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<arg>filename=TC07_logout_success.png</arg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="NOT RUN" start="2026-03-17T12:52:37.138345" elapsed="0.000033"/>
+</kw>
+<kw name="Close Page" owner="Browser" type="TEARDOWN">
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the ``page`` in ``context`` in ``browser``.</doc>
+<status status="PASS" start="2026-03-17T12:52:37.138620" elapsed="0.002138"/>
+</kw>
+<msg time="2026-03-17T12:52:37.147633" level="INFO">Switching context to context=5585dc60-750d-4220-a4ea-f18f29ad93d1 in CURRENT</msg>
+<msg time="2026-03-17T12:52:37.150657" level="INFO">Successfully changed active context: context=5585dc60-750d-4220-a4ea-f18f29ad93d1</msg>
+<msg time="2026-03-17T12:52:37.153556" level="INFO">Successfully closed Context</msg>
+<doc>Vérifie le flux complet connexion puis déconnexion</doc>
+<tag>login</tag>
+<tag>logout</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-03-17T12:52:27.103308" elapsed="10.037572">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://www.saucedemo.com/", waiting until "load"
+</status>
+</test>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-03-17T12:52:37.198903" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-17T12:52:37.154235" elapsed="0.044823"/>
+</kw>
+<doc>Scénarios de test de connexion - SauceDemo
+Site: https://www.saucedemo.com
+Framework: Robot Framework + Browser (Playwright)</doc>
+<status status="FAIL" start="2026-03-17T12:51:26.044776" elapsed="71.154353"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="7" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="7" skip="0">login</stat>
+<stat pass="0" fail="1" skip="0">logout</stat>
+<stat pass="0" fail="4" skip="0">negative</stat>
+<stat pass="0" fail="1" skip="0">performance</stat>
+<stat pass="0" fail="2" skip="0">positive</stat>
+<stat pass="0" fail="2" skip="0">security</stat>
+<stat pass="0" fail="2" skip="0">smoke</stat>
+<stat pass="0" fail="2" skip="0">validation</stat>
+</tag>
+<suite>
+<stat name="Login Tests" id="s1" pass="0" fail="7" skip="0">Login Tests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
